@@ -4,7 +4,7 @@
 #include <string.h>
 #include <unistd.h>
 
-
+//server program
 void handle_client(int sockfd, struct sockaddr_in client_addr, socklen_t client_len, tftp_packet *packet);
 
 int main() {
